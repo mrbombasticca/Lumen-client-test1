@@ -1,0 +1,18 @@
+{
+  "key.lumen.open_gui": "Open Lumen GUI",
+  "key.category.lumen.main": "Lumen",
+  "key.lumen.toggle.crystal_aura": "Toggle Crystal Aura",
+  "key.lumen.toggle.hover_totem": "Toggle Hover Totem",
+  "key.lumen.toggle.auto_clicker": "Toggle Auto Clicker",
+  "key.lumen.toggle.flight": "Toggle Flight",
+  "key.lumen.toggle.auto_sprint": "Toggle Auto Sprint",
+  "key.lumen.toggle.auto_crafter": "Toggle Auto Crafter",
+  "key.lumen.toggle.tree_farmer": "Toggle Tree Farmer",
+  "key.lumen.toggle.auto_eat": "Toggle Auto Eat",
+  "key.lumen.toggle.auto_tool": "Toggle Auto Tool",
+  "key.lumen.toggle.auto_fish": "Toggle Auto Fish",
+  "key.lumen.toggle.freecam": "Toggle Freecam",
+  "key.lumen.toggle.fullbright": "Toggle Fullbright",
+  "key.lumen.toggle.zoom": "Zoom (hold)",
+  "key.lumen.toggle.anti_afk": "Toggle Anti AFK"
+}

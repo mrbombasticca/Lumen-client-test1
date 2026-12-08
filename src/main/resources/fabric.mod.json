@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "lumen",
+  "version": "${version}",
+  "name": "Lumen Client",
+  "description": "Lightweight modular client with a minimal click GUI (Right Shift).",
+  "authors": [],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.lumen.LumenClient"]
+  },
+  "mixins": ["lumen.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.17.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

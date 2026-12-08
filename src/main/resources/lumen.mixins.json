@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "dev.lumen.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["CameraMixin", "EntityMixin", "GameRendererMixin", "HandledScreenAccessor"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
